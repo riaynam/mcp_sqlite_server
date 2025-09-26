@@ -1,5 +1,5 @@
 """
-SQLite Employees CRUD (tweaked version)
+SQLite Employees CRUD 
 
 Small quality-of-life tweaks while keeping behavior the same:
 - Connection now enables row_factory (named columns) and foreign key pragma.
